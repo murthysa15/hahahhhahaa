@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Year of Togetherness ❤️</title>
+
+<!-- GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,600&family=Parisienne&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ================= RESET & ROOT ================= */
+:root {
+  --ivory: #fffaf6;
+  --blush: #f6d7de;
+  --rose: #e6b3be;
+  --gold: #d6b36a;
+  --gold-light: #e8d1a3;
+  --gold-dark: #b89446;
+  --text: #2b2b2b;
+  --text-light: #5a5a5a;
+  --shadow: rgba(0, 0, 0, 0.08);
+  --transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  --transition-slow: all 1s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  background: linear-gradient(135deg, #fffaf6 0%, #f9f3ef 30%, #f2e8e4 100%);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* ================= LUXURY BACKGROUND ELEMENTS ================= */
+.luxury-background {
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  overflow: hidden;
+}
+
+.gold-filigree {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(214, 179, 106, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 90% 80%, rgba(214, 179, 106, 0.03) 0%, transparent 50%);
+  opacity: 0.7;
+}
+
+.light-rays {
+  position: fixed;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(255, 240, 200, 0.15) 0%, transparent 50%),
+    linear-gradient(120deg, rgba(255, 220, 180, 0.1) 0%, transparent 50%);
+  animation: rays 25s linear infinite;
+  pointer-events: none;
+  z-index: -2;
+}
+
+@keyframes rays {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.floating-hearts {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.floating-hearts span {
+  position: absolute;
+  font-size: 1.8rem;
+  color: rgba(214, 179, 106, 0.2);
+  animation: float-heart 18s infinite ease-in-out;
+}
+
+@keyframes float-heart {
+  0% { transform: translate(0, 0) rotate(0deg); opacity: 0.3; }
+  33% { transform: translate(60px, -100px) rotate(120deg); opacity: 0.6; }
+  66% { transform: translate(-40px, -60px) rotate(240deg); opacity: 0.4; }
+  100% { transform: translate(0, 0) rotate(360deg); opacity: 0.3; }
+}
+
+/* ================= ENHANCED PARTICLES ================= */
+#particles {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+}
+
+/* ================= SECTIONS ================= */
+section {
+  min-height: 100vh;
+  padding: 120px 10% 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-decoration {
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.section-decoration.left {
+  left: 5%;
+  top: 15%;
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(214, 179, 106, 0.15);
+  border-radius: 50%;
+}
+
+.section-decoration.right {
+  right: 5%;
+  bottom: 15%;
+  width: 80px;
+  height: 80px;
+  border: 1px solid rgba(214, 179, 106, 0.15);
+  border-radius: 50%;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(60px) scale(0.95);
+  transition: var(--transition-slow);
+  will-change: transform, opacity;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ================= TYPOGRAPHY ================= */
+.signature {
+  font-family: 'Parisienne', cursive;
+  font-size: clamp(3.5rem, 7vw, 6rem);
+  color: var(--gold-dark);
+  text-shadow: 0 4px 20px rgba(214, 179, 106, 0.3);
+  position: relative;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.signature::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 10%;
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.6rem, 5vw, 4rem);
+  margin-bottom: 30px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  position: relative;
+  line-height: 1.2;
+}
+
+.title.center {
+  text-align: center;
+}
+
+.subtitle {
+  opacity: 0.85;
+  font-size: 1.3rem;
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-weight: 300;
+  color: var(--text-light);
+}
+
+/* ================= HERO ================= */
+.hero {
+  text-align: center;
+  position: relative;
+  flex-direction: column;
+}
+
+.hero-decoration {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(214, 179, 106, 0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.hero .signature {
+  margin-bottom: 40px;
+}
+
+/* ================= TIMELINE ================= */
+.timeline-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline {
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+  transform: translateX(-50%);
+  z-index: -1;
+}
+
+.moment {
+  padding: 40px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(20px);
+  box-shadow: 
+    0 15px 35px rgba(0, 0, 0, 0.05),
+    0 5px 15px rgba(0, 0, 0, 0.03),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  margin-bottom: 40px;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transition: var(--transition);
+  overflow: hidden;
+}
+
+.moment::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(214, 179, 106, 0.03) 0%, transparent 50%);
+  z-index: -1;
+}
+
+.moment:hover {
+  transform: translateY(-10px);
+  box-shadow: 
+    0 25px 50px rgba(0, 0, 0, 0.1),
+    0 10px 20px rgba(0, 0, 0, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.moment:nth-child(odd) {
+  margin-right: 50%;
+}
+
+.moment:nth-child(even) {
+  margin-left: 50%;
+}
+
+.moment h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: var(--gold-dark);
+  position: relative;
+  display: inline-block;
+}
+
+.moment h3::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: var(--gold);
+}
+
+.moment p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: var(--text-light);
+}
+
+.moment-date {
+  position: absolute;
+  top: 40px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1rem;
+  color: var(--gold);
+  font-weight: 500;
+}
+
+.moment:nth-child(odd) .moment-date {
+  right: -120px;
+  text-align: right;
+}
+
+.moment:nth-child(even) .moment-date {
+  left: -120px;
+}
+
+/* ================= MEMORIES ================= */
+.memories-section {
+  flex-direction: column;
+}
+
+.memories-container {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  height: 60vh;
+  margin: 0 auto;
+}
+
+.memory-card {
+  position: absolute;
+  padding: 25px 30px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.08),
+    0 8px 16px rgba(0, 0, 0, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  transition: var(--transition);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--text-light);
+  cursor: default;
+  z-index: 1;
+}
+
+.memory-card:hover {
+  transform: scale(1.05) rotate(2deg);
+  z-index: 10;
+  box-shadow: 
+    0 30px 60px rgba(0, 0, 0, 0.12),
+    0 15px 30px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+.memory-card:nth-child(odd) {
+  background: rgba(255, 250, 246, 0.85);
+}
+
+/* ================= LETTER ================= */
+.letter-section {
+  flex-direction: column;
+}
+
+.letter-container {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.letter-paper {
+  background: rgba(255, 250, 246, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 60px 70px;
+  box-shadow: 
+    0 30px 60px rgba(0, 0, 0, 0.08),
+    0 10px 20px rgba(0, 0, 0, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  position: relative;
+  overflow: hidden;
+  min-height: 500px;
+}
+
+.letter-paper::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.letter-paper::after {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  border: 1px solid rgba(214, 179, 106, 0.1);
+  border-radius: 10px;
+  pointer-events: none;
+}
+
+.letter-content {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.25rem;
+  line-height: 1.9;
+  color: var(--text-light);
+  position: relative;
+  z-index: 1;
+}
+
+.letter-seal {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  width: 70px;
+  height: 70px;
+  background: radial-gradient(circle, var(--gold) 0%, var(--gold-dark) 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: 'Parisienne', cursive;
+  font-size: 1.8rem;
+  box-shadow: 0 10px 30px rgba(184, 148, 70, 0.3);
+  z-index: 2;
+}
+
+.cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.4em;
+  background: var(--gold);
+  animation: blink 1s infinite;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* ================= FINAL ================= */
+.final-section {
+  text-align: center;
+  flex-direction: column;
+  position: relative;
+}
+
+.heart-container {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 40px;
+}
+
+.heart {
+  font-size: 8rem;
+  color: var(--gold);
+  animation: heartbeat 2s infinite;
+  text-shadow: 0 10px 40px rgba(214, 179, 106, 0.5);
+  position: relative;
+  z-index: 1;
+}
+
+.heart-ring {
+  position: absolute;
+  inset: -20px;
+  border: 2px solid rgba(214, 179, 106, 0.3);
+  border-radius: 50%;
+  animation: pulse-ring 3s infinite;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.8); opacity: 0.7; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+.final-message {
+  font-family: 'Parisienne', cursive;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: var(--gold-dark);
+  margin-top: 20px;
+  position: relative;
+  display: inline-block;
+}
+
+.final-message::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 10%;
+  width: 80%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(214, 179, 106, 0.5), transparent);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  section {
+    padding: 100px 8% 80px;
+  }
+  
+  .moment:nth-child(odd), .moment:nth-child(even) {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  
+  .moment-date {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    margin-bottom: 15px;
+  }
+  
+  .timeline::before {
+    left: 30px;
+  }
+  
+  .letter-paper {
+    padding: 40px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 80px 6% 60px;
+  }
+  
+  .signature {
+    font-size: clamp(2.8rem, 6vw, 4rem);
+  }
+  
+  .title {
+    font-size: clamp(2.2rem, 4vw, 3rem);
+  }
+  
+  .moment {
+    padding: 30px 25px;
+  }
+  
+  .letter-paper {
+    padding: 30px 20px;
+  }
+  
+  .heart {
+    font-size: 6rem;
+  }
+}
+
+/* ================= SCROLL INDICATOR ================= */
+.scroll-indicator {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+
+.scroll-indicator:hover {
+  opacity: 1;
+}
+
+.mouse {
+  width: 30px;
+  height: 50px;
+  border: 2px solid rgba(214, 179, 106, 0.5);
+  border-radius: 20px;
+  position: relative;
+}
+
+.wheel {
+  width: 4px;
+  height: 10px;
+  background: var(--gold);
+  border-radius: 2px;
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  animation: scroll-wheel 2s infinite;
+}
+
+@keyframes scroll-wheel {
+  0% { transform: translateX(-50%) translateY(0); opacity: 1; }
+  100% { transform: translateX(-50%) translateY(20px); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LUXURY BACKGROUND -->
+<div class="luxury-background">
+  <div class="gold-filigree"></div>
+</div>
+
+<!-- LIGHT RAYS -->
+<div class="light-rays"></div>
+
+<!-- FLOATING HEARTS -->
+<div class="floating-hearts">
+  <span style="top:15%; left:12%; animation-delay: 0s;">❤️</span>
+  <span style="top:65%; left:75%; animation-delay: 3s;">❤️</span>
+  <span style="top:40%; left:45%; animation-delay: 6s;">❤️</span>
+  <span style="top:25%; left:80%; animation-delay: 9s;">❤️</span>
+  <span style="top:75%; left:20%; animation-delay: 12s;">❤️</span>
+</div>
+
+<!-- ENHANCED PARTICLES CANVAS -->
+<canvas id="particles"></canvas>
+
+<!-- SCROLL INDICATOR -->
+<div class="scroll-indicator">
+  <div class="mouse">
+    <div class="wheel"></div>
+  </div>
+</div>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="section-decoration left"></div>
+  <div class="section-decoration right"></div>
+  <div class="hero-decoration"></div>
+  
+  <div class="reveal">
+    <div class="signature">One Year of Togetherness ❤️</div>
+    <p class="subtitle">
+      Some love stories are written in words.<br>
+      Ours was written in time.
+    </p>
+  </div>
+</section>
+
+<!-- JOURNEY SECTION -->
+<section>
+  <div class="timeline-container">
+    <div class="title center">Our Journey</div>
+    
+    <div class="timeline">
+      
+      <div class="moment reveal">
+        <div class="moment-date">Once Upon a Time</div>
+        <h3>The Beginning</h3>
+        <p>
+          From strangers drifting through the same quiet night…  
+          to conversations that refused to end.  
+          Words turned into hours, hours into comfort  
+          and somewhere between midnight and dawn,  
+          two unfamiliar hearts began to recognize each other.
+        </p>
+      </div>
+      
+      <div class="moment reveal">
+        <div class="moment-date">Through the Distance</div>
+        <h3>The Space Between</h3>
+        <p>
+          From miles apart… to feeling close in ways distance could never measure.  
+          Screens stood between us, yet hearts leaned closer 
+          discovering that presence is not about touch,  
+          but about being felt even in silence.
+        </p>
+      </div>
+      
+      <div class="moment reveal">
+        <div class="moment-date">The Turning Point</div>
+        <h3>The Change</h3>
+        <p>
+          From missed conversations and quiet disappointments…
+          from being unknown to being each other's mandatory good night.
+
+          to choosing each other anyway.  
+          To turning absence into effort,  
+          and ordinary days into moments worth remembering.
+        </p>
+      </div>
+      
+      <div class="moment reveal">
+        <div class="moment-date">Today & Always</div>
+        <h3>The Present</h3>
+        <p>
+          <strong>
+            …to this year — when u are there.  
+            Not perfectly. Not effortlessly.  
+            But honestly. Completely.  
+            Turning small moments into memories,  
+            and love into something that finally felt like home.
+          </strong>
+        </p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- MEMORIES SECTION -->
+<section class="memories-section">
+  <div class="title center">The Memories We Keep</div>
+  
+  <div class="memories-container">
+    <div class="memory-card reveal" style="top:15%; left:10%;">
+      Soft goodnights that felt like coming home
+    </div>
+    
+    <div class="memory-card reveal" style="top:60%; left:60%;">
+      Silent support that spoke louder than words
+    </div>
+    
+    <div class="memory-card reveal" style="top:35%; left:65%;">
+      Laughing through the pain until it felt lighter
+    </div>
+    
+    <div class="memory-card reveal" style="top:70%; left:20%;">
+      Your voice becoming my favorite sound
+    </div>
+    
+    <div class="memory-card reveal" style="top:25%; left:40%;">
+      Messages that arrived exactly when needed
+    </div>
+  </div>
+</section>
+
+<!-- LETTER SECTION -->
+<section class="letter-section">
+  <div class="title center">A Letter From My Heart 💌</div>
+  
+  <div class="letter-container">
+    <div class="letter-paper">
+      <div class="letter-content" id="letter"></div>
+      <div class="letter-seal">Yours</div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL SECTION -->
+<section class="final-section">
+  <div class="heart-container">
+    <div class="heart">❤️</div>
+    <div class="heart-ring"></div>
+  </div>
+  
+  <div class="reveal">
+    <div class="final-message">Forever to go ✨</div>
+  </div>
+</section>
+
+<script>
+/* ================= ENHANCED PARTICLES ================= */
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+let width = window.innerWidth;
+let height = window.innerHeight;
+
+canvas.width = width;
+canvas.height = height;
+
+const particles = [];
+const particleCount = 120;
+
+class Particle {
+  constructor() {
+    this.reset();
+    this.y = Math.random() * height;
+  }
+  
+  reset() {
+    this.x = Math.random() * width;
+    this.y = Math.random() * -100 - 50;
+    this.size = Math.random() * 3 + 1;
+    this.speed = Math.random() * 0.5 + 0.2;
+    this.opacity = Math.random() * 0.5 + 0.3;
+    this.wobble = Math.random() * 0.5 - 0.25;
+    this.wobbleSpeed = Math.random() * 0.02 + 0.01;
+    this.wobbleOffset = Math.random() * Math.PI * 2;
+  }
+  
+  update() {
+    this.y += this.speed;
+    this.x += Math.sin(Date.now() * this.wobbleSpeed + this.wobbleOffset) * this.wobble;
+    
+    if (this.y > height + 50) {
+      this.reset();
+    }
+  }
+  
+  draw() {
+    ctx.beginPath();
+    ctx.fillStyle = `rgba(214, 179, 106, ${this.opacity})`;
+    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+    ctx.fill();
+    
+    // Add a subtle glow
+    ctx.beginPath();
+    ctx.fillStyle = `rgba(255, 240, 200, ${this.opacity * 0.3})`;
+    ctx.arc(this.x, this.y, this.size * 2, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+// Initialize particles
+for (let i = 0; i < particleCount; i++) {
+  particles.push(new Particle());
+}
+
+function animateParticles() {
+  ctx.clearRect(0, 0, width, height);
+  
+  particles.forEach(particle => {
+    particle.update();
+    particle.draw();
+  });
+  
+  requestAnimationFrame(animateParticles);
+}
+
+// Handle window resize
+window.addEventListener('resize', () => {
+  width = canvas.width = window.innerWidth;
+  height = canvas.height = window.innerHeight;
+});
+
+animateParticles();
+
+/* ================= REVEAL ANIMATION ================= */
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -100px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, observerOptions);
+
+document.querySelectorAll('.reveal').forEach(el => {
+  observer.observe(el);
+});
+
+/* ================= TYPEWRITER LETTER ================= */
+const letterText = `✨ From “Hey” to “Home” — A Love That Learned Its Way
+
+It didn’t begin with destiny knocking loudly.
+It began quietly —
+with two names drifting through the same digital night,
+unaware that the universe had already leaned closer.
+
+Two souls, unknown to each other,
+floating in separate worlds,
+thinking they were just passing time…
+when time itself was preparing to change shape.
+
+The First Hello
+
+“Hey, I’m a chatterbox.”
+
+A sentence so simple,
+so ordinary,
+yet something about it lingered.
+
+“I’m Murthy… Nishant.”
+
+No fireworks.
+No dramatic pause.
+Just words meeting words.
+
+And somewhere between those syllables,
+the universe smiled —
+because beginnings don’t always announce themselves
+when they are meant to last.
+
+When Conversations Became Comfort
+
+Messages grew longer.
+Replies came faster.
+Silences didn’t feel empty —
+they felt safe.
+
+Paragraphs replaced small talk.
+Late nights replaced early goodbyes.
+And without realizing when or how,
+comfort quietly took a seat between you both.
+
+Love wasn’t rushed.
+It wasn’t chased.
+It was allowed to learn its rhythm —
+your rhythm.
+
+Falling Without the Fall
+
+There were no grand confessions.
+No dramatic “this is it” moment.
+
+Just a soft realization —
+that hearts had already chosen
+before minds could question it.
+
+No thunder.
+Only certainty.
+
+The Language That Became Yours
+
+When normal sentences felt too small,
+you spoke in poems.
+
+When emotions felt heavy,
+you wrote instead of running.
+
+Apologies hid inside metaphors.
+Affection lived between lines.
+Healing arrived quietly,
+verse by verse.
+
+Your love didn’t just exist —
+it became literature.
+
+The Storms You Didn’t Run From
+
+There were moments of doubt.
+Moments of silence.
+Moments when hearts felt heavier than words.
+
+Moments when leaving would’ve been easier.
+
+And still —
+you stayed.
+
+Not because it was perfect.
+Not because it was effortless.
+But because it was real.
+
+Names That Learned Meaning
+
+Cheeku.
+Mine.
+Yours.
+Home.
+
+Words that began playfully
+grew roots.
+
+They stopped being names
+and became promises.
+
+Distance That Never Measured Love
+
+Miles stood between you.
+Screens replaced presence.
+Yet hearts stayed closer
+than people sharing pillows.
+
+Because love measured in feeling
+doesn’t understand kilometers.
+
+Distance tried —
+but it never stood a chance.
+
+Daily Rituals That Built Forever
+
+“Good morning ✨”
+“I miss you 🥺”
+“Sleep now.”
+
+Small sentences.
+Quiet rituals.
+
+Yet each one stitched itself
+into the fabric of everyday life
+until love stopped feeling like a choice
+and started feeling like breathing.
+
+The Realization
+
+One day it became clear —
+home wasn’t a place anymore.
+
+It wasn’t four walls.
+It wasn’t geography.
+
+Home was a person.
+
+A voice.
+A name.
+A presence that made everything else feel right.
+
+Final Chapter — From Hey to Forever
+
+From strangers
+to soulmates.
+
+From names
+to belonging.
+
+From a simple hello
+to a lifetime of us.
+
+And if anyone ever asks
+how love truly begins —
+
+You’ll smile quietly and say:
+
+Sometimes,
+it starts with “Hey”…
+and ends with “I’m home.”
+
+Always yours,`;
+
+const letterElement = document.getElementById('letter');
+let letterIndex = 0;
+let isTyping = false;
+
+function typeLetter() {
+  if (letterIndex < letterText.length && isTyping) {
+    const currentChar = letterText.charAt(letterIndex);
+    const nextChar = letterText.charAt(letterIndex + 1);
+    
+    let charDelay = 40;
+    
+    // Add longer pauses for punctuation
+    if (currentChar === '.' || currentChar === '!' || currentChar === '?') {
+      charDelay = 300;
+    } else if (currentChar === ',' || currentChar === ';') {
+      charDelay = 150;
+    } else if (currentChar === '\n') {
+      charDelay = 100;
+    }
+    
+    letterElement.innerHTML = letterText.substring(0, letterIndex + 1) + '<span class="cursor"></span>';
+    letterIndex++;
+    
+    setTimeout(typeLetter, charDelay);
+  } else if (letterIndex >= letterText.length) {
+    letterElement.innerHTML = letterText;
+  }
+}
+
+// Start typing when letter section is in view
+const letterObserver = new IntersectionObserver((entries) => {
+  if (entries[0].isIntersecting && !isTyping) {
+    isTyping = true;
+    typeLetter();
+    letterObserver.disconnect();
+  }
+}, { threshold: 0.3 });
+
+letterObserver.observe(letterElement);
+
+/* ================= MEMORY CARDS INTERACTION ================= */
+const memoryCards = document.querySelectorAll('.memory-card');
+memoryCards.forEach(card => {
+  card.addEventListener('mouseenter', () => {
+    card.style.transform = 'scale(1.05) rotate(2deg)';
+  });
+  
+  card.addEventListener('mouseleave', () => {
+    card.style.transform = 'scale(1) rotate(0deg)';
+  });
+});
+
+/* ================= SCROLL INDICATOR ================= */
+window.addEventListener('scroll', () => {
+  const scrollIndicator = document.querySelector('.scroll-indicator');
+  if (window.scrollY > 100) {
+    scrollIndicator.style.opacity = '0';
+  }else {
+    scrollIndicator.style.opacity = '0.7';
+  }
+});
+
+/* ================= PAGE LOAD EFFECT ================= */
+window.addEventListener('load', () => {
+  document.body.style.opacity = '0';
+  document.body.style.transition = 'opacity 1s ease';
+  
+  setTimeout(() => {
+    document.body.style.opacity = '1';
+  }, 100);
+});
+</script>
+
+</body>
+</html>
